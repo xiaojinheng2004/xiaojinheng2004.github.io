@@ -78,13 +78,24 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px;background:#eef5f4;
 #demo h3{margin:10px 0;font-size:24px}
 #demo p{color:var(--muted);margin-bottom:14px}
 @media(max-width:720px){#demo{grid-template-columns:1fr;gap:18px}}
+.projects h3{font-size:24px;margin:7px 0 10px;text-wrap:balance}
+.projects p{color:var(--muted)}
+.projects strong,.period,.awards time{color:var(--teal)}
+.projects article+article{border-top:1px solid var(--line);padding-top:24px;margin-top:24px}
+.period,.awards time{font:600 14px/1.6 Consolas,monospace}
+.period{float:right;margin:4px 0 0 12px}
+.awards{margin:0;padding:0;list-style:none}
+.awards li{display:flex;gap:26px;align-items:baseline;padding:10px 0}
+.awards li:first-child{padding-top:2px}
+.awards li+li{border-top:1px solid var(--line)}
+@media(max-width:680px){.period{float:none;margin:0 0 5px}.projects h3{font-size:22px}.awards li{gap:16px}}
 </style>
 </head>
 <body id="top">
 <header>
 <a href="#top" class="logo" aria-label="Jinheng Xiao home">
 <svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true"><path d="M5 23 15 5 29 18 5 23" fill="none" stroke="#087e7d" stroke-width="1.7"/><g fill="#006e6d"><circle cx="5" cy="23" r="4"/><circle cx="15" cy="5" r="4"/></g><circle cx="29" cy="18" r="4" fill="#d16f35"/></svg>JX</a>
-<nav aria-label="Main"><a href="#publications">Publications</a><a href="#research">Research</a><a href="#education">Education</a><a href="#honors">Honors</a></nav>
+<nav aria-label="Main"><a href="#publications">Publications</a><a href="#research">Projects</a><a href="#education">Education</a><a href="#honors">Honors</a></nav>
 </header>
 <main>
 <section id="about">
@@ -125,21 +136,39 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px;background:#eef5f4;
 <a href="encirclement.mp4">Open video ↗</a></div>
 </div>
 </section>
-<section id="research"><h2>Research</h2>
-<div class="topics">
-<div><div class="label">01 / Coordination</div><h3>Air–surface teams</h3><p>In our simulations, drones and boats switch roles as their view changes. A robot can relay information to teammates that temporarily lose sight of the target.</p></div>
-<div><div class="label">02 / Planning</div><h3>Multi-agent trajectories</h3><p>My projects span trajectory planning for individual drones and teams of robots. I’m interested in how each robot’s route affects what its teammates can see.</p></div>
+<section id="research">
+<h2>Selected Research Projects</h2>
+<div class="projects">
+<article>
+<div class="label">01 / Multi-UAV simulation</div>
+<h3>Event-Triggered Communication for Multi-UAV Trajectory Planning</h3>
+<p>I extended DLSC-GC so that each UAV uses trajectory deviations to decide when to send an update. In simulations with 10 UAVs, this reduced communication volume by <strong>20%</strong> compared with the original DLSC-GC algorithm.</p>
+</article>
+<article>
+<div class="label">02 / Hardware implementation</div>
+<h3>UAV Trajectory Planning with EGO-Planner</h3>
+<p>I reproduced EGO-Planner and deployed it on a physical UAV to test real-time trajectory planning on hardware.</p>
+</article>
 </div>
 </section>
 <section id="education">
 <h2>Education</h2>
 <div>
-<!-- EDIT: Add study dates when confirmed. -->
-<div class="entry"><h3>Beijing Institute of Technology</h3><p>Master’s student · School of Artificial Intelligence<br>Swarm intelligence · Admitted by recommendation</p></div>
-<div class="entry"><h3>Beijing Institute of Technology</h3><p>Bachelor’s degree · School of Aerospace Engineering<br>GPA 3.9 / 4.0</p></div>
+<div class="entry"><div class="period">Sep 2026 – Present</div><h3>Beijing Institute of Technology</h3>
+<p>Master’s student, School of Artificial Intelligence<br>Swarm intelligence · Admitted by recommendation</p></div>
+<div class="entry"><div class="period">Sep 2022 – Jul 2026</div><h3>Beijing Institute of Technology</h3>
+<p>B.Eng. in Detection, Guidance and Control Technology<br>School of Aerospace Engineering · GPA 3.90 / 4.00</p></div>
 </div>
 </section>
-<section id="honors"><h2>Honors &amp; Awards</h2><div class="medal"><svg width="44" height="52" viewBox="0 0 44 52" aria-hidden="true"><path d="M12 28 6 50l10-5 6 6 6-6 10 5-6-22" fill="#14696b"/><circle cx="22" cy="19" r="17" fill="#fff7e8" stroke="#b67322" stroke-width="2"/><path d="m22 8 3 7 8 1-6 6 2 8-7-4-7 4 2-8-6-6 8-1Z" fill="#bd7a26"/></svg><div><h3>National Scholarship, China</h3><p>Two-time recipient</p></div></div></section>
+<section id="honors">
+<h2>Honors &amp; Awards</h2>
+<ul class="awards">
+<li><time>2026</time><strong>National Scholarship, China</strong></li>
+<li><time>2025</time>BYD Scholarship</li>
+<li><time>2024</time>DWIN Scholarship</li>
+<li><time>2023</time><strong>National Scholarship, China</strong></li>
+</ul>
+</section>
 <section><h2>Technical Skills</h2><p>ROS &nbsp; · &nbsp; C++ &nbsp; · &nbsp; MATLAB</p></section>
 </main>
 <footer>Jinheng Xiao · Beijing<a href="#top">Back to top ↑</a></footer>
